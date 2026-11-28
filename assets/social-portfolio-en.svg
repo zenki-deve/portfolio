@@ -2,9 +2,9 @@
  <rect width="1200" height="630" fill="#FAFBFD"/><path d="M0 530h1200M790 0v530" stroke="#2563EB" stroke-opacity=".10"/>
  <rect x="56" y="54" width="46" height="46" rx="13" fill="#2563EB"/><path d="m69 77 10 10 13-20" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
  <g font-family="Arial, Segoe UI, sans-serif"><text x="118" y="88" fill="#0F172A" font-size="30" font-weight="700">ZENKI DEV</text>
- <text x="56" y="253" fill="#0F172A" font-size="62" font-weight="700" letter-spacing="-1.5">Web. Backend.</text>
- <text x="56" y="334" fill="#2563EB" font-size="62" font-weight="700" letter-spacing="-1.5">Automation.</text>
- <text x="58" y="411" fill="#0F172A" opacity=".76" font-size="25">Web apps · Telegram bots · Scraping &amp; APIs</text>
- <text x="58" y="586" fill="#0F172A" opacity=".76" font-size="23">Go · Python · React · Docker</text>
+ <text x="56" y="253" fill="#0F172A" font-size="60" font-weight="700" letter-spacing="-1.5">Software Engineer.</text>
+ <text x="56" y="334" fill="#2563EB" font-size="60" font-weight="700" letter-spacing="-1.5">Web &amp; Automation.</text>
+ <text x="58" y="411" fill="#0F172A" opacity=".76" font-size="25">Web apps · Backend · Bots &amp; Scraping</text>
+ <text x="58" y="586" fill="#0F172A" opacity=".76" font-size="23">Go · Python · TypeScript · React</text>
  <text x="1128" y="586" text-anchor="end" fill="#2563EB" font-size="22" font-weight="700">ZENKI DEV</text></g>
  <rect x="836" y="148" width="308" height="306" rx="28" fill="#2563EB" opacity=".055"/><g transform="translate(850 160)"><path d="m90 100-65 50 65 50m120-100 65 50-65 50m-55-135-40 170" fill="none" stroke="#2563EB" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
