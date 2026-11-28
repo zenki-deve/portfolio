@@ -324,7 +324,6 @@ if (logsContainer) {
         line.style.color = log.color;
         line.style.fontWeight = log.bold ? '700' : '400';
         line.style.whiteSpace = 'nowrap';
-        line.style.fontSize = '0.8rem';
         line.style.lineHeight = '1.6';
         line.textContent = log.text;
         
@@ -449,18 +448,57 @@ if (typeof gsap !== 'undefined') {
     });
 }
 
-// --- 8. NAVIGATION SCROLL EFFECT ---
+// --- 8. NAVIGATION SCROLL EFFECT & MOBILE MENU ---
 const nav = document.querySelector('.nav-wrapper');
 const dynamicNav = document.querySelector('.dynamic-nav');
+const navToggle = document.querySelector('.nav-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
 
 if (nav && dynamicNav) {
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
-            dynamicNav.style.background = 'rgba(255, 255, 255, 0.9)';
+            dynamicNav.style.background = 'rgba(255, 255, 255, 0.94)';
             dynamicNav.style.boxShadow = '0 20px 40px -24px rgba(15, 23, 42, 0.24)';
         } else {
-            dynamicNav.style.background = 'rgba(255, 255, 255, 0.76)';
+            dynamicNav.style.background = 'rgba(255, 255, 255, 0.82)';
             dynamicNav.style.boxShadow = '0 14px 40px -24px rgba(15, 23, 42, 0.22), 0 2px 6px rgba(15, 23, 42, 0.04)';
+        }
+    }, { passive: true });
+}
+
+if (navToggle && mobileMenu) {
+    const closeMobileMenu = () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        mobileMenu.hidden = true;
+    };
+
+    navToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!isOpen));
+        mobileMenu.hidden = isOpen;
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', closeMobileMenu);
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!mobileMenu.hidden && nav && !nav.contains(e.target)) {
+            closeMobileMenu();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !mobileMenu.hidden) {
+            closeMobileMenu();
+            navToggle.focus();
+        }
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 768 && !mobileMenu.hidden) {
+            closeMobileMenu();
         }
     });
 }

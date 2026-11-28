@@ -25,7 +25,7 @@
     
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     
-    <link rel="stylesheet" href="style.css?v=2.0">
+    <link rel="stylesheet" href="style.css?v=2.1">
 </head>
 <body>
 
@@ -60,14 +60,30 @@
                     <span>Stack</span>
                 </a>
             </div>
-            <a href="mailto:zenki.developer@gmail.com" class="nav-cta magnetic">
+            <div class="nav-actions">
+                <a href="mailto:zenki.developer@gmail.com" class="nav-cta magnetic">
+                    <span class="cta-dot"></span>
+                    <span class="cta-label-text">Let's Talk</span>
+                    <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="mobile-menu" hidden>
+            <a href="#expertise" class="mobile-nav-item"><span>01</span>Expertise</a>
+            <a href="#work" class="mobile-nav-item"><span>02</span>Work</a>
+            <a href="#about" class="mobile-nav-item"><span>03</span>About</a>
+            <a href="#skills" class="mobile-nav-item"><span>04</span>Stack</a>
+            <a href="mailto:zenki.developer@gmail.com" class="mobile-nav-cta">
                 <span class="cta-dot"></span>
                 <span>Let's Talk</span>
-                <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
-                </svg>
             </a>
-        </nav>
+        </div>
     </div>
 
     <!-- Progress Bar -->
@@ -825,6 +841,6 @@
     <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="main.js?v=2.0"></script>
+    <script src="main.js?v=2.1"></script>
 </body>
 </html>
